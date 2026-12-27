@@ -67,7 +67,7 @@ export const outerHubPages: OuterPage[] = [
     title: 'How Much Does a Handyman Cost in Salisbury? | 2026 Rates | FixWell',
     h1: 'How Much Does a Handyman Cost in Salisbury? 2026 Pricing Guide',
     metaDescription:
-      'Handyman pricing guide for Salisbury and Wiltshire 2026: hourly rates (£20–£40/hr), fixed-price jobs, callout fees, VAT status of small traders, and typical costs for common handyman jobs.',
+      'Handyman pricing guide for Salisbury and Wiltshire 2026: hourly rates, fixed-price jobs, callout fees, VAT status of small traders, and typical costs for common handyman jobs.',
     macroContext:
       'Handyman pricing in Salisbury and Wiltshire: hourly rates, fixed-price jobs, what affects cost, how to get a fair quote, and what is included',
     intent: 'Informational/commercial: pricing research with high conversion proximity',
