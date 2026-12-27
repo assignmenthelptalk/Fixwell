@@ -26,27 +26,6 @@ const certs = (await getEntry('trustBadges', 'main'))?.data;
         </div>
       </div>
 
-      <!-- Badge: DBS Checked -->
-      <div class="trust-badge">
-        <div class="trust-badge__icon" aria-hidden="true">
-          <svg viewBox="0 0 52 52" width="52" height="52" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect x="11" y="7" width="30" height="38" rx="5" fill="var(--navy)" opacity=".1"/>
-            <rect x="11" y="7" width="30" height="38" rx="5" stroke="var(--navy)" stroke-width="2.5"/>
-            <circle cx="26" cy="22" r="6" stroke="var(--navy)" stroke-width="2.2" fill="none"/>
-            <path d="M15 38c0-6.08 4.92-11 11-11s11 4.92 11 11" stroke="var(--navy)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-            <circle cx="36" cy="38" r="7" fill="var(--orange)"/>
-            <polyline points="33,38 35.5,40.5 39.5,36" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <div class="trust-badge__body">
-          <strong class="trust-badge__title">DBS Checked</strong>
-          <p class="trust-badge__desc">Enhanced background checks carried out — safe to invite into your home.</p>
-          {certs?.dbsCertificateNumber && (
-            <span class="trust-badge__cert">DBS Certificate {certs.dbsCertificateNumber}</span>
-          )}
-        </div>
-      </div>
-
     </div>
   </div>
 </section>
@@ -60,7 +39,7 @@ const certs = (await getEntry('trustBadges', 'main'))?.data;
 
   .trust-badges__grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 1.25rem;
   }
 
@@ -105,11 +84,5 @@ const certs = (await getEntry('trustBadges', 'main'))?.data;
     font-size: .75rem;
     color: var(--text-light);
     margin-top: .15rem;
-  }
-
-  @media (max-width: 600px) {
-    .trust-badges__grid {
-      grid-template-columns: 1fr;
-    }
   }
 </style>
