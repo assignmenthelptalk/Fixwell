@@ -20,7 +20,7 @@ const crumbs = [
   <Hero
     variant="service"
     title="Get a Free Quote"
-    subtitle="Fill in the form below or call us directly. We reply within a few hours, aim to visit non-urgent jobs within 1 to 3 days, and attend emergencies the same day."
+    subtitle="Fill in the form below or call us directly. We work weekday evenings and weekends. Before 5pm on weekdays, please text or WhatsApp and we will reply that evening."
     badge="Free, No-Obligation"
     ctaPrimary={{ text: 'Fill in the Quote Form', href: '#quote' }}
   />
@@ -28,7 +28,7 @@ const crumbs = [
   {sent && (
     <div class="sent-banner">
       <div class="container">
-        <p>✅ <strong>Message sent!</strong> We will get back to you within a few hours. If your job is urgent, please call us directly on <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>.</p>
+        <p>✅ <strong>Message sent!</strong> On weekdays we reply after 5pm. If your job is urgent, please call us directly on <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>.</p>
       </div>
     </div>
   )}
@@ -40,15 +40,15 @@ const crumbs = [
       <div class="grid-3">
         <div class="card">
           <h3>📞 Call Us</h3>
-          <p>For urgent or emergency jobs, calling is the fastest way to reach us.</p>
+          <p>Before 5pm on weekdays, please text or WhatsApp this number and we will reply that evening.</p>
           <a href={`tel:${site.phone}`} class="contact-big-link">{site.phoneDisplay}</a>
-          <p class="contact-small">Mon–Sun, 7am–8pm</p>
+          <p class="contact-small">Mon–Fri 5pm–8pm, Sat–Sun 9am–5pm</p>
         </div>
         <div class="card">
           <h3>✉️ Email</h3>
           <p>For non-urgent enquiries or if you prefer to write, email us any time.</p>
           <a href={`mailto:${site.email}`} class="contact-big-link">{site.email}</a>
-          <p class="contact-small">We usually reply within a few hours</p>
+          <p class="contact-small">On weekdays we reply after 5pm</p>
         </div>
         <div class="card">
           <h3>📍 Based In</h3>
