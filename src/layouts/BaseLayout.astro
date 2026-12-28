@@ -1,6 +1,7 @@
 ---
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { getEntry } from 'astro:content';
 import { site } from '../data/site';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -35,6 +36,8 @@ const ogSlug = Astro.url.pathname.replace(/^\/+|\/+$/g, '') || 'home';
 const hasPageCard = existsSync(join(process.cwd(), 'public', 'og', `${ogSlug}.jpg`));
 const ogImage = new URL(ogImageProp ?? (hasPageCard ? `/og/${ogSlug}.jpg` : '/og/default.jpg'), site.url).href;
 
+const owner = (await getEntry('trustBadges', 'main'))?.data.ownerName;
+
 const localBusinessSchema = {
   '@context': 'https://schema.org',
   '@type': 'LocalBusiness',
@@ -43,6 +46,10 @@ const localBusinessSchema = {
   url: site.url,
   telephone: site.phone,
   email: site.email,
+  logo: `${site.url}/logo.png`,
+  image: `${site.url}/logo.png`,
+  sameAs: ['https://www.facebook.com/people/FixWell-Services/61577810262572/'],
+  ...(owner ? { founder: { '@type': 'Person', name: owner } } : {}),
   address: {
     '@type': 'PostalAddress',
     addressLocality: site.city,
