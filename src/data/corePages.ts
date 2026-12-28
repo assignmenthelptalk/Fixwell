@@ -34,10 +34,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-01',
     slug: 'handyman-services-salisbury',
     pageType: 'service-hub',
-    title: 'Handyman Services Salisbury | FixWell Services',
+    title: 'Handyman Services in Salisbury & Wiltshire | FixWell',
     h1: 'Handyman Services in Salisbury & Wiltshire',
     metaDescription:
-      'Professional, fully insured handyman services in Salisbury and Wiltshire. Home repairs, property maintenance, emergency callouts, carpentry, plumbing, decorating and renovation. Call FixWell Services on +44 7391 599 078.',
+      'Fully insured handyman services in Salisbury and Wiltshire: repairs, maintenance, carpentry, plumbing, decorating and more. Call +44 7391 599 078.',
     macroContext:
       'Professional, fully insured handyman services covering all home repair, maintenance, and improvement needs in Salisbury and Wiltshire',
     priority: 'P0',
@@ -105,10 +105,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-02',
     slug: 'emergency-handyman-salisbury',
     pageType: 'service-hub',
-    title: 'Emergency Handyman Salisbury | Same-Day Repairs | FixWell Services',
+    title: 'Emergency Handyman Salisbury | Same-Day Repairs | FixWell',
     h1: 'Emergency Handyman Salisbury: Same-Day Callouts',
     metaDescription:
-      'Emergency handyman in Salisbury: same-day callouts for burst pipes, broken locks, storm damage, electrical faults and heating failures. Fully insured, 7am–8pm Mon–Sun. Call FixWell Services now: +44 7391 599 078.',
+      'Emergency handyman in Salisbury: same-day callouts for burst pipes, broken locks and storm damage. Mon–Sun, 7am–8pm. Call +44 7391 599 078.',
     macroContext:
       'Same-day emergency handyman callouts in Salisbury for burst pipes, broken locks, electrical faults, heating failures, storm damage',
     priority: 'P0',
@@ -143,10 +143,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-03',
     slug: 'property-maintenance-salisbury',
     pageType: 'service-hub',
-    title: 'Property Maintenance Salisbury | Routine Upkeep & Inspections | FixWell',
+    title: 'Property Maintenance Salisbury & Wiltshire | FixWell',
     h1: 'Property Maintenance Salisbury: Reliable, Insured Service',
     metaDescription:
-      'Property maintenance in Salisbury and Wiltshire: routine inspections, seasonal upkeep and preventive repairs for homeowners and property owners. Renting out? See our landlord service. Fully insured. FixWell Services.',
+      'Property maintenance in Salisbury and Wiltshire: routine inspections, seasonal upkeep and preventive repairs for homeowners. Fully insured. Free quotes.',
     macroContext:
       'Property maintenance in Salisbury covering routine checks, seasonal upkeep, and preventive repairs',
     priority: 'P0',
@@ -177,10 +177,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-04',
     slug: 'landlord-property-maintenance-salisbury',
     pageType: 'service-hub',
-    title: 'Landlord Property Maintenance Salisbury | Fully Insured | FixWell',
+    title: 'Landlord Property Maintenance Salisbury | FixWell',
     h1: 'Landlord Property Maintenance in Salisbury: Trusted & Insured',
     metaDescription:
-      'Landlord property maintenance in Salisbury: between-tenancy preparation, routine inspections, compliance work, and emergency repairs for rental properties. Fully insured. FixWell Services.',
+      'Landlord property maintenance in Salisbury: between-tenancy preparation, routine inspections and emergency repairs for rentals. Fully insured.',
     macroContext:
       'Landlord property maintenance in Salisbury: between-tenancy preparation, routine inspections, compliance checks, emergency repairs for rental properties',
     priority: 'P0',
@@ -218,7 +218,7 @@ export const coreHubPages: CorePage[] = [
     title: 'Home Repairs Salisbury | FixWell Services',
     h1: 'Home Repairs in Salisbury: Professional & Reliable',
     metaDescription:
-      'Professional home repairs in Salisbury: leaking taps, sticking doors, broken sockets, carpentry repairs, and structural patching. Fully insured handyman service. FixWell Services.',
+      'Home repairs in Salisbury: leaking taps, sticking doors, broken sockets, carpentry and patching. Fully insured handyman service. Free quotes.',
     macroContext:
       'Professional home repairs in Salisbury covering plumbing, electrical, carpentry, doors, windows, and structural repairs',
     priority: 'P1',
@@ -250,10 +250,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-06',
     slug: 'odd-jobs-salisbury',
     pageType: 'service-hub',
-    title: 'Odd Jobs Salisbury | Handyman for Small Tasks | FixWell Services',
+    title: 'Odd Jobs Salisbury | Handyman for Small Tasks | FixWell',
     h1: 'Odd Jobs in Salisbury: No Job Too Small',
     metaDescription:
-      'Handyman for odd jobs in Salisbury: shelf fitting, furniture assembly, curtain rails, picture hanging, draught-proofing and minor repairs. Fully insured. FixWell Services.',
+      'Handyman for odd jobs in Salisbury: shelves, flat-pack, curtain rails, picture hanging, draught-proofing and minor repairs. Fully insured. Free quotes.',
     macroContext:
       'Professional handyman for odd jobs in Salisbury: shelf installation, furniture assembly, minor repairs, small plumbing and electrical tasks',
     priority: 'P1',
@@ -289,7 +289,7 @@ export const coreHubPages: CorePage[] = [
     title: 'Garden Maintenance Salisbury | Landscaping & Outdoor Repairs',
     h1: 'Garden Maintenance in Salisbury: Outdoor Care All Year',
     metaDescription:
-      'Garden maintenance in Salisbury and Wiltshire: lawn care, hedge trimming, fence repair, paving repair, and seasonal outdoor upkeep. Fully insured. FixWell Services.',
+      'Garden maintenance in Salisbury and Wiltshire: lawn care, hedge trimming, fence repair, paving repair and seasonal upkeep. Fully insured. Free quotes.',
     macroContext:
       'Garden maintenance and landscaping in Salisbury: lawn care, fence repair, gate repair, paving, garden furniture, and seasonal outdoor upkeep',
     priority: 'P1',
@@ -311,10 +311,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-08',
     slug: 'painting-decorating-salisbury',
     pageType: 'service-hub',
-    title: 'Painting and Decorating Salisbury | Interior & Exterior | FixWell',
+    title: 'Painting & Decorating Salisbury | FixWell Services',
     h1: 'Painting & Decorating in Salisbury: Professional Finish',
     metaDescription:
-      'Professional painting and decorating in Salisbury: interior and exterior painting, skirting boards, feature walls, full room decoration. Period property experience. Fully insured. FixWell Services.',
+      'Painting and decorating in Salisbury: interior and exterior painting, skirting boards, feature walls and full rooms. Fully insured. Free quotes.',
     macroContext:
       'Professional painting and decorating in Salisbury: interior and exterior painting, skirting board finishing, feature walls, full room decoration',
     priority: 'P1',
@@ -339,7 +339,7 @@ export const coreHubPages: CorePage[] = [
     title: 'Carpentry Services Salisbury | Joinery & Woodwork | FixWell',
     h1: 'Carpentry & Joinery in Salisbury: Skilled Woodwork',
     metaDescription:
-      'Carpentry and joinery in Salisbury: door repairs, shelving installation, skirting boards, furniture assembly, timber fixing and sash window repairs. Fully insured. FixWell Services.',
+      'Carpentry and joinery in Salisbury: door repairs, shelving, skirting boards, furniture assembly and sash window repairs. Fully insured. Free quotes.',
     macroContext:
       'Carpentry and joinery in Salisbury: shelving installation, furniture assembly, door repairs, timber fixing, bespoke woodwork',
     priority: 'P1',
@@ -364,7 +364,7 @@ export const coreHubPages: CorePage[] = [
     title: 'Renovation Services Salisbury | Kitchen & Bathroom | FixWell',
     h1: 'Home Renovation in Salisbury: Kitchen, Bathroom & More',
     metaDescription:
-      'Home renovation in Salisbury: kitchen renovation, bathroom renovation, room refurbishment, and property improvement projects. Fully insured, trade-sequenced, fixed-price. FixWell Services.',
+      'Home renovation in Salisbury: kitchens, bathrooms, room refurbishment and property improvements, with fixed-price quotes. Fully insured.',
     macroContext:
       'Home renovation in Salisbury: kitchen renovation, bathroom renovation, interior refurbishment, and property improvement projects',
     priority: 'P1',
@@ -392,10 +392,10 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-11',
     slug: 'plumbing-repairs-salisbury',
     pageType: 'service-hub',
-    title: 'Plumbing Repairs Salisbury | Taps, Toilets & Waste Traps | FixWell',
+    title: 'Plumbing Repairs Salisbury | Taps & Toilets | FixWell',
     h1: 'Plumbing Repairs in Salisbury: Taps, Toilets & Waste Traps Fixed Fast',
     metaDescription:
-      'Minor plumbing repairs in Salisbury: leaking taps, running toilets, blocked sinks and waste traps, and tap or shower replacement. For burst pipes and leaks see our leak repair service. Fully insured. FixWell Services.',
+      'Minor plumbing repairs in Salisbury: leaking taps, running toilets, blocked sinks, and tap or shower replacement. Fully insured. Free quotes.',
     macroContext:
       'Minor plumbing repairs in Salisbury: leaking taps, running toilets, blocked sinks and waste traps, tap installation, and shower or toilet fitting replacement',
     priority: 'P2',
@@ -423,7 +423,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Plumbing Leak Repairs Salisbury | FixWell Services',
     h1: 'Plumbing Leak Repairs in Salisbury',
     metaDescription:
-      'Expert plumbing leak repairs in Salisbury: burst pipes, dripping compression joints, radiator valve leaks and under-sink repairs. Same-day emergency response. FixWell Services, fully insured.',
+      'Plumbing leak repairs in Salisbury: burst pipes, dripping joints, radiator valves and under-sink leaks. Same-day emergency response. Fully insured.',
     macroContext:
       'Emergency and routine plumbing leak repairs in Salisbury: burst pipes, dripping taps, leaking joints, and water damage prevention',
     priority: 'P1',
@@ -444,10 +444,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-02',
     slug: 'electrical-repairs-salisbury',
     pageType: 'service-detail',
-    title: 'Electrical Repairs Salisbury | Sockets, Lights & Switches | FixWell',
+    title: 'Electrical Repairs Salisbury | Sockets & Lights | FixWell',
     h1: 'Electrical Repairs in Salisbury: Sockets, Lights & Switches',
     metaDescription:
-      'Minor electrical repairs in Salisbury: faulty sockets, light fitting replacement, switch repairs and basic circuit checks within UK Part P limits. Fully insured. FixWell Services.',
+      'Minor electrical repairs in Salisbury: like-for-like sockets, switches and light fittings within UK Part P limits. Fully insured. Free quotes.',
     macroContext:
       'Minor electrical repairs in Salisbury: faulty sockets, light fitting replacement, switch repairs, basic circuit checks (within UK legal limits)',
     priority: 'P1',
@@ -467,7 +467,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Broken Lock & Door Repair Salisbury | FixWell Services',
     h1: 'Broken Lock & Door Repair in Salisbury',
     metaDescription:
-      'Broken lock and door repairs in Salisbury: cylinder replacement, strike plate adjustment, multipoint lock repair, door realignment. Same-day security response. Fully insured. FixWell Services.',
+      'Broken lock and door repairs in Salisbury: cylinders, strike plates, multipoint locks and door realignment, with same-day response. Fully insured.',
     macroContext:
       'Broken lock and door repairs in Salisbury: lock replacement, door alignment, hinge repair, security restoration for homes and rental properties',
     priority: 'P1',
@@ -484,10 +484,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-04',
     slug: 'between-tenancy-property-preparation-salisbury',
     pageType: 'service-detail',
-    title: 'Between Tenancy Property Preparation Salisbury | FixWell Services',
+    title: 'Between-Tenancy Property Preparation Salisbury | FixWell',
     h1: 'Between Tenancy Property Preparation in Salisbury',
     metaDescription:
-      'Between-tenancy property preparation in Salisbury: snag repairs, repainting, compliance checks, silicone resealing and full void-period preparation for landlords. FixWell Services, fully insured.',
+      'Between-tenancy preparation in Salisbury: snag repairs, repainting, silicone resealing and full void-period work for landlords. Fully insured. Free quotes.',
     macroContext:
       'Between-tenancy property preparation in Salisbury: repairs, repainting, carpet checks, compliance inspections and cleaner coordination before the new tenant',
     priority: 'P1',
@@ -511,7 +511,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Gutter Cleaning Salisbury | FixWell Services',
     h1: 'Gutter Cleaning in Salisbury: Blockage Removal & Maintenance',
     metaDescription:
-      'Gutter cleaning and maintenance in Salisbury: clearing leaf blockages, flushing downpipes, joint inspection, fascia checks. Fully insured. FixWell Services.',
+      'Gutter cleaning in Salisbury: clearing leaf blockages, flushing downpipes and checking joints and fascias. Fully insured. Free quotes.',
     macroContext:
       'Gutter cleaning and maintenance in Salisbury: clearing blockages, downpipe checks, fascia board inspection, overflow prevention',
     priority: 'P1',
@@ -531,7 +531,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Shelf Installation Salisbury | FixWell Services',
     h1: 'Shelf Installation in Salisbury: Secure Fitting to Any Wall',
     metaDescription:
-      'Shelf installation in Salisbury: floating shelves, alcove shelving, garage racking, secure fixing to solid stone, brick, and plasterboard walls. Fully insured. FixWell Services.',
+      'Shelf installation in Salisbury: floating shelves, alcoves and garage racking, fixed securely to stone, brick or plasterboard. Fully insured.',
     macroContext:
       'Professional shelf installation in Salisbury: floating shelves, alcove shelving, garage shelving, secure fixing to all wall types',
     priority: 'P1',
@@ -548,10 +548,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-07',
     slug: 'furniture-assembly-salisbury',
     pageType: 'service-detail',
-    title: 'Furniture Assembly Salisbury | Flat-Pack & Self-Assembly | FixWell',
+    title: 'Furniture & Flat-Pack Assembly Salisbury | FixWell',
     h1: 'Furniture Assembly in Salisbury: IKEA, B&Q & All Brands',
     metaDescription:
-      'Furniture assembly in Salisbury: IKEA, B&Q, Argos, Dunelm and all flat-pack brands. Fast, professional assembly with correct hinge adjustment and wall anchoring. FixWell Services.',
+      'Furniture assembly in Salisbury: IKEA, B&Q, Argos, Dunelm and all flat-pack brands, with wall anchoring where needed. Fully insured. Free quotes.',
     macroContext:
       'Professional flat-pack and self-assembly furniture assembly in Salisbury: IKEA, B&Q, and all major brands',
     priority: 'P1',
@@ -571,7 +571,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Skirting Board Painting Salisbury | FixWell Services',
     h1: 'Skirting Board Painting in Salisbury: Clean, Professional Finish',
     metaDescription:
-      'Skirting board painting in Salisbury: filling, sanding, priming, and gloss or satinwood finish. Carpets and floors fully protected. Fully insured. FixWell Services.',
+      'Skirting board painting in Salisbury: filling, sanding, priming and a gloss or satinwood finish, with carpets protected. Fully insured. Free quotes.',
     macroContext:
       'Skirting board painting and finishing in Salisbury: preparation, priming, gloss finish, protecting carpets and flooring',
     priority: 'P1',
@@ -591,7 +591,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Fence Repair Salisbury | Posts & Panels | FixWell Services',
     h1: 'Fence Repair in Salisbury: Posts, Panels & Storm Damage',
     metaDescription:
-      'Fence repair and replacement in Salisbury: rotted post replacement, panel repair, post concreting, storm damage. Fully insured handyman service. FixWell Services.',
+      'Fence repair and replacement in Salisbury: rotted posts, broken panels, post concreting and storm damage. Fully insured handyman service. Free quotes.',
     macroContext:
       'Fence repair and replacement in Salisbury: leaning post straightening, panel replacement, post concreting, storm damage repairs',
     priority: 'P1',
@@ -611,7 +611,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Paving Slab Replacement Salisbury | FixWell Services',
     h1: 'Paving Slab Repair & Replacement in Salisbury',
     metaDescription:
-      'Paving slab repair and replacement in Salisbury: sunken, cracked, or rocking slabs re-laid with correct sub-base, sand bed, and kiln-dried jointing. FixWell Services.',
+      'Paving slab repair and replacement in Salisbury: sunken, cracked or rocking slabs re-laid on the correct sub-base. Fully insured. Free quotes.',
     macroContext:
       'Paving slab repair and replacement in Salisbury: cracked or sunken slabs, re-levelling, sand jointing, patio restoration',
     priority: 'P1',
@@ -628,10 +628,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-11',
     slug: 'door-hinge-repair-salisbury',
     pageType: 'service-detail',
-    title: 'Door Hinge Installation & Repair Salisbury | FixWell Services',
+    title: 'Door Hinge Repair & Fitting Salisbury | FixWell Services',
     h1: 'Door Hinge Repair & Installation in Salisbury',
     metaDescription:
-      'Door hinge repair and replacement in Salisbury: sagging doors, stiff hinges, stripped screw holes, and hinge replacement for internal and external doors. FixWell Services, fully insured.',
+      'Door hinge repair and replacement in Salisbury: sagging doors, stiff hinges and stripped screw holes, inside and out. Fully insured. Free quotes.',
     macroContext:
       'Door hinge installation and repair in Salisbury: sagging doors, stiff hinges, loose fixings, hinge replacement for internal and external doors',
     priority: 'P1',
@@ -651,7 +651,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Kitchen Renovation Salisbury | FixWell Services',
     h1: 'Kitchen Renovation in Salisbury: Transform Your Kitchen',
     metaDescription:
-      'Kitchen renovation in Salisbury: cabinet replacement, worktop fitting, tiling, full refurbishment. FixWell Services manages the project from strip-out to snagging. Fully insured.',
+      'Kitchen renovation in Salisbury: cabinet replacement, worktop fitting, tiling and full refurbishment, from strip-out to snagging. Fully insured.',
     macroContext:
       'Kitchen renovation and refurbishment in Salisbury: cabinet replacement, worktop installation, tiling, painting, and full kitchen transformations',
     priority: 'P1',
@@ -671,7 +671,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Bathroom Renovation Salisbury | FixWell Services',
     h1: 'Bathroom Renovation in Salisbury: Fresh, Clean Bathrooms',
     metaDescription:
-      'Bathroom renovation in Salisbury: tiling, sanitaryware fitting, tanking, resealing and full bathroom refurbishment. FixWell Services manages your project end to end. Fully insured.',
+      'Bathroom renovation in Salisbury: tiling, sanitaryware fitting, tanking, resealing and full refurbishment, managed end to end. Fully insured. Free quotes.',
     macroContext:
       'Bathroom renovation in Salisbury: tiling, fitting, resealing, painting, and full bathroom refurbishment',
     priority: 'P1',
@@ -691,7 +691,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Roof Repair Salisbury | Tiles, Flashing & Leaks | FixWell',
     h1: 'Roof Repair in Salisbury: Tiles, Flashing & Small Leaks Fixed',
     metaDescription:
-      'Roof repair in Salisbury: slipped and cracked tile replacement, minor flashing and felt repairs, storm damage. Fully insured, safe working at height. FixWell Services.',
+      'Roof repair in Salisbury: slipped and cracked tiles, minor flashing and felt repairs, and storm damage. Safe working at height. Fully insured.',
     macroContext:
       'Handyman-scope roof repair in Salisbury: slipped and cracked tile replacement, minor lead flashing repair, small flat roof felt patches, storm damage',
     priority: 'P1',
@@ -715,7 +715,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Window Repair Salisbury | Sash & Casement Windows | FixWell',
     h1: 'Window Repair in Salisbury: Sash & Casement Windows Fixed',
     metaDescription:
-      'Window repair in Salisbury: sash window re-cording, draught-proofing, freeing painted-shut sashes, and casement window adjustment. Period property experience. FixWell Services.',
+      'Window repair in Salisbury: sash re-cording, draught-proofing, freeing painted-shut sashes and casement adjustment. Fully insured. Free quotes.',
     macroContext:
       'Sash and casement window repair in Salisbury: re-cording, freeing painted-shut sashes, draught-proofing, hinge adjustment',
     priority: 'P1',
@@ -736,10 +736,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-16',
     slug: 'tiling-services-salisbury',
     pageType: 'service-detail',
-    title: 'Tiling Services Salisbury | Walls, Splashbacks & Re-grouting | FixWell',
+    title: 'Tiling Salisbury | Walls, Splashbacks & Grout | FixWell',
     h1: 'Tiling Services in Salisbury: Walls, Splashbacks & Re-grouting',
     metaDescription:
-      'Tiling services in Salisbury: bathroom and kitchen wall tiling, splashbacks, re-grouting, and loose or cracked tile repair. Fully insured. FixWell Services.',
+      'Tiling in Salisbury: bathroom and kitchen walls, splashbacks, re-grouting and loose or cracked tile repair. Fully insured. Free quotes.',
     macroContext:
       'Standalone tiling services in Salisbury: bathroom and kitchen wall tiling, splashbacks, re-grouting, individual tile repair',
     priority: 'P1',
@@ -760,10 +760,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-17',
     slug: 'flooring-fitting-salisbury',
     pageType: 'service-detail',
-    title: 'Flooring Fitting Salisbury | Laminate, Vinyl & Floorboards | FixWell',
+    title: 'Floor Fitting Salisbury | Laminate, Vinyl & LVT | FixWell',
     h1: 'Flooring Fitting in Salisbury: Laminate, Vinyl & Floorboards',
     metaDescription:
-      'Flooring fitting in Salisbury: laminate and vinyl/LVT installation, plus squeaking or damaged floorboard repair for period properties. Fully insured. FixWell Services.',
+      'Floor fitting in Salisbury: laminate, vinyl and LVT, plus squeaking or damaged floorboard repair in period homes. Fully insured. Free quotes.',
     macroContext:
       'Flooring fitting and floorboard repair in Salisbury: laminate and vinyl/LVT installation, original timber floorboard repair',
     priority: 'P1',
@@ -784,10 +784,10 @@ export const tier2ServicePages: CorePage[] = [
     id: 'core-sub-18',
     slug: 'tv-wall-mounting-salisbury',
     pageType: 'service-detail',
-    title: 'TV Wall Mounting Salisbury | Bracket Fitting | FixWell Services',
+    title: 'TV Wall Mounting Salisbury | FixWell Services',
     h1: 'TV Wall Mounting in Salisbury: Secure Bracket Fitting',
     metaDescription:
-      'TV wall mounting in Salisbury: secure bracket fitting on brick, stone or plasterboard walls, with optional cable concealment. Fully insured. FixWell Services.',
+      'TV wall mounting in Salisbury: secure bracket fitting on brick, stone or plasterboard, with optional cable concealment. Fully insured. Free quotes.',
     macroContext:
       'TV wall bracket fitting in Salisbury: fixed, tilting and full-motion brackets on masonry and plasterboard walls, cable concealment',
     priority: 'P2',
@@ -811,7 +811,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Curtain Rail & Blind Fitting Salisbury | FixWell Services',
     h1: 'Curtain Rail & Blind Fitting in Salisbury',
     metaDescription:
-      'Curtain rail, pole and blind fitting in Salisbury: bay windows, recess and face-fix blinds, secure fixing to any wall type. Fully insured. FixWell Services.',
+      'Curtain rail, pole and blind fitting in Salisbury: bay windows, recess and face-fix blinds, secure fixing to any wall type. Fully insured. Free quotes.',
     macroContext:
       'Curtain rail and blind fitting in Salisbury: bay windows, recess and face-fix blinds, solid masonry and plasterboard reveals',
     priority: 'P2',
@@ -837,10 +837,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Amesbury',
     nearby: ['handyman-wilton', 'handyman-tidworth', 'handyman-andover'],
-    title: 'Handyman Amesbury | FixWell Services',
+    title: 'Handyman Amesbury | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Amesbury: Local, Reliable & Fully Insured',
     metaDescription:
-      'Professional handyman in Amesbury, SP4: home repairs, property maintenance, landlord services and same-day emergency callouts. FixWell Services, 8 miles from Salisbury. Call +44 7391 599 078.',
+      'Professional handyman in Amesbury, SP4: home repairs, property maintenance, landlord services and same-day emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Amesbury, Wiltshire: home repairs, maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -866,10 +866,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Wilton',
     nearby: ['handyman-amesbury', 'handyman-downton'],
-    title: 'Handyman Wilton | FixWell Services',
+    title: 'Handyman Wilton | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Wilton: Professional Home Repair Service',
     metaDescription:
-      'Professional handyman in Wilton, SP2: period property repairs, home maintenance, carpentry and same-day emergency callouts. FixWell Services, just 3 miles from Salisbury. Call +44 7391 599 078.',
+      'Professional handyman in Wilton, SP2: period property repairs, home maintenance, carpentry and same-day emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Wilton, Wiltshire: home repairs, property maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -890,10 +890,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Tidworth',
     nearby: ['handyman-amesbury', 'handyman-andover'],
-    title: 'Handyman Tidworth | FixWell Services',
+    title: 'Handyman Tidworth | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Tidworth: Reliable Local Service',
     metaDescription:
-      'Professional handyman in Tidworth, SP9: landlord maintenance, between-tenancy preparation, home repairs and emergency callouts for garrison-area properties. FixWell Services. Call +44 7391 599 078.',
+      'Professional handyman in Tidworth, SP9: landlord maintenance, between-tenancy preparation, home repairs and emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Tidworth, Wiltshire: home repairs, property maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -914,10 +914,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Fordingbridge',
     nearby: ['handyman-downton'],
-    title: 'Handyman Fordingbridge | FixWell Services',
+    title: 'Handyman Fordingbridge | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Fordingbridge: Trusted Local Repairs',
     metaDescription:
-      'Professional handyman in Fordingbridge, SP6: home repairs, garden and fence work, period property maintenance and emergency callouts. FixWell Services, 11 miles from Salisbury. Call +44 7391 599 078.',
+      'Professional handyman in Fordingbridge, SP6: home repairs, garden and fence work, period properties and emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Fordingbridge, Hampshire: home repairs, maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -938,10 +938,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Downton',
     nearby: ['handyman-fordingbridge', 'handyman-wilton'],
-    title: 'Handyman Downton | FixWell Services',
+    title: 'Handyman Downton | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Downton: Professional Local Service',
     metaDescription:
-      'Professional handyman in Downton, SP5: period cottage repairs, carpentry, painting, home maintenance and same-day emergency callouts. FixWell Services, 6 miles from Salisbury. Call +44 7391 599 078.',
+      'Professional handyman in Downton, SP5: period cottage repairs, carpentry, painting, home maintenance and emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Downton, Wiltshire: home repairs, property maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -962,10 +962,10 @@ export const locationPages: CorePage[] = [
     pageType: 'location',
     shortLabel: 'Andover',
     nearby: ['handyman-tidworth', 'handyman-amesbury'],
-    title: 'Handyman Andover | FixWell Services',
+    title: 'Handyman Andover | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Andover: Skilled, Insured & Local',
     metaDescription:
-      'Professional handyman in Andover, SP10 and SP11: home repairs, HMO and landlord maintenance, property preparation and emergency callouts. FixWell Services, 18 miles from Salisbury. Call +44 7391 599 078.',
+      'Professional handyman in Andover, SP10 and SP11: home repairs, HMO and landlord maintenance and emergency callouts. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Andover, Hampshire: home repairs, property maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [

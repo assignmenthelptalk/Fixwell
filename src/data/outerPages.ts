@@ -22,7 +22,7 @@ export const outerHubPages: OuterPage[] = [
     title: 'What Does a Handyman Do? Services, Skills & Scope | FixWell',
     h1: 'What Does a Handyman Do? A Complete Guide',
     metaDescription:
-      'What does a handyman do? A precise guide to handyman scope in the UK: services covered, legal limits, what requires a specialist tradesman, and how to use a handyman effectively in Salisbury and Wiltshire.',
+      'What does a handyman do? The jobs covered in the UK, the legal limits, when you need a specialist and how to get the most from a visit.',
     macroContext:
       'Comprehensive definition of the handyman trade: what services fall within handyman scope, what requires a specialist tradesman, and how to use a handyman effectively',
     intent: 'Informational: top-of-funnel definition page',
@@ -64,10 +64,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-02',
     slug: 'handyman-cost-salisbury',
     pageType: 'outer-info',
-    title: 'How Much Does a Handyman Cost in Salisbury? | 2026 Rates | FixWell',
+    title: 'Handyman Cost in Salisbury: Job Price Guide | FixWell',
     h1: 'How Much Does a Handyman Cost in Salisbury? 2026 Pricing Guide',
     metaDescription:
-      'Handyman pricing guide for Salisbury and Wiltshire 2026: hourly rates, fixed-price jobs, callout fees, VAT status of small traders, and typical costs for common handyman jobs.',
+      'What handyman jobs cost in Salisbury: typical prices for shelves, flat-pack, fences, gutters and TV mounting, plus callout fees, VAT and fair quotes.',
     macroContext:
       'Handyman pricing in Salisbury and Wiltshire: hourly rates, fixed-price jobs, what affects cost, how to get a fair quote, and what is included',
     intent: 'Informational/commercial: pricing research with high conversion proximity',
@@ -109,10 +109,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-03',
     slug: 'handyman-vs-tradesman',
     pageType: 'outer-info',
-    title: 'Handyman vs Tradesman: When to Use Each for Home Repairs | FixWell',
+    title: 'Handyman vs Tradesman: Which Do You Need? | FixWell',
     h1: 'Handyman vs Tradesman: When to Use Each for Home Repairs',
     metaDescription:
-      'Handyman vs tradesman in the UK: when to use each, legal scope of handyman work, what requires Gas Safe or Part P certification, and cost comparison. Decision guide for Salisbury homeowners.',
+      'Handyman or tradesman? What each can legally do in the UK, when you need Gas Safe or Part P, and how the costs compare for Salisbury homeowners.',
     macroContext:
       'When to use a handyman versus a specialist tradesman (plumber, electrician, builder): legal scope, cost comparison, job complexity guide for UK homeowners',
     intent: 'Informational: decision-support query',
@@ -159,10 +159,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-04',
     slug: 'landlord-property-maintenance-legal-obligations',
     pageType: 'outer-info',
-    title: 'Landlord Property Maintenance Legal Obligations in England | FixWell',
+    title: 'Landlord Maintenance Obligations in England | FixWell',
     h1: 'Landlord Property Maintenance Legal Obligations in England',
     metaDescription:
-      'Landlord property maintenance legal obligations in England: Landlord and Tenant Act 1985 s.11, Homes (Fitness for Human Habitation) Act 2018, annual gas safety certificate, 5-year EICR, repair response times, and penalties for non-compliance.',
+      'Landlord maintenance duties in England: Section 11 repairs, fitness for habitation, gas safety, 5-year EICR, response times and penalties.',
     macroContext:
       'UK landlord legal duties for property maintenance: Homes (Fitness for Human Habitation) Act, gas safety, electrical inspections, routine repair obligations, and consequences of non-compliance',
     intent: 'Informational: high-value landlord research query',
@@ -208,10 +208,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-05',
     slug: 'home-maintenance-schedule-uk',
     pageType: 'outer-info',
-    title: 'Home Maintenance Schedule: Annual Checklist for UK Homeowners | FixWell',
+    title: 'Annual Home Maintenance Checklist for UK Homes | FixWell',
     h1: 'Annual Home Maintenance Schedule for UK Homeowners',
     metaDescription:
-      'Annual home maintenance schedule for UK homeowners: seasonal checklist across spring, summer, autumn, and winter, which tasks require a professional, and how to protect older properties in Salisbury and Wiltshire.',
+      'Annual home maintenance checklist for UK homeowners: what to do each season, which jobs need a professional and how to protect older properties.',
     macroContext:
       'Annual home maintenance checklist for UK homeowners: seasonal tasks, systems to inspect, signs of wear, and which tasks need a professional handyman',
     intent: 'Informational: planning and preventative maintenance query',
@@ -253,10 +253,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-06',
     slug: 'how-to-find-reliable-handyman-wiltshire',
     pageType: 'outer-info',
-    title: 'How to Find a Reliable Handyman in Wiltshire | FixWell Services',
+    title: 'How to Find a Reliable Handyman in Wiltshire | FixWell',
     h1: 'How to Find a Reliable Handyman in Wiltshire',
     metaDescription:
-      'How to find a reliable handyman in Wiltshire: what questions to ask before booking, insurance requirements, red flags to avoid, how to verify legitimacy, and what a professional handyman service looks like.',
+      'How to find a reliable handyman in Wiltshire: questions to ask before booking, insurance to check, red flags to avoid and what good service looks like.',
     macroContext:
       'How to vet and choose a handyman in Wiltshire: what questions to ask, insurance requirements, red flags to avoid, and what a professional service looks like',
     intent: 'Informational: trust-building pre-purchase research',
@@ -294,10 +294,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-07',
     slug: 'when-do-you-need-emergency-handyman',
     pageType: 'outer-info',
-    title: 'When Do You Need an Emergency Handyman? Warning Signs | FixWell',
+    title: 'When Do You Need an Emergency Handyman? | FixWell',
     h1: 'When Do You Need an Emergency Handyman? Key Warning Signs',
     metaDescription:
-      'When to call an emergency handyman: what counts as a home emergency, burst pipes, broken locks, electrical faults, storm damage, heating failure, and how to get same-day help in Salisbury (+44 7391 599 078).',
+      'When to call an emergency handyman: burst pipes, broken locks, storm damage and heating failure, and how to get same-day help in Salisbury.',
     macroContext:
       'Signs that a repair cannot wait: burst pipes, electrical faults, broken locks, storm damage, heating failure, and how to find emergency help in Salisbury',
     intent: 'Informational: urgency trigger education',
@@ -339,10 +339,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-08',
     slug: 'diy-vs-professional-home-repairs-uk',
     pageType: 'outer-info',
-    title: 'DIY vs Professional Home Repairs: What UK Homeowners Need to Know | FixWell',
+    title: 'DIY vs Professional Home Repairs: UK Guide | FixWell',
     h1: "DIY vs Professional Home Repairs: A UK Homeowner's Guide",
     metaDescription:
-      'DIY vs professional home repairs in the UK: what the law allows, where DIY becomes risky, the true cost of failed DIY, UK legal restrictions on gas and electrical work, and how to make the right call for your Salisbury home.',
+      'DIY or professional? What UK law allows, where DIY gets risky, the true cost of failed repairs, and the limits on gas and electrical work.',
     macroContext:
       'When DIY is appropriate versus when to call a professional handyman: legal limits for electrical and plumbing work in the UK, safety risks, and cost of getting it wrong',
     intent: 'Informational: decision-support plus risk-awareness',
@@ -380,10 +380,10 @@ export const outerHubPages: OuterPage[] = [
     id: 'outer-hub-09',
     slug: 'preparing-home-for-winter-uk',
     pageType: 'outer-info',
-    title: 'Preparing Your Home for Winter: Property Maintenance Guide | FixWell',
+    title: 'Preparing Your Home for Winter: UK Checklist | FixWell',
     h1: 'Preparing Your Home for Winter: Complete UK Property Guide',
     metaDescription:
-      'Preparing your home for winter in the UK: gutter clearing, pipe insulation, boiler servicing, roof inspection, draught-proofing, and which tasks need a professional handyman in Salisbury and Wiltshire.',
+      'Prepare your home for winter: gutter clearing, pipe insulation, boiler servicing, roof checks and draught-proofing, and which jobs need a professional.',
     macroContext:
       'Winter-proofing a home in the UK: pipe insulation, boiler servicing, gutter clearing, roof checks, door and window draught-proofing, and what a handyman can help with',
     intent: 'Informational: seasonal, shareable content',
@@ -428,10 +428,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-01',
     slug: 'assured-shorthold-tenancy-maintenance-obligations',
     pageType: 'outer-info',
-    title: 'Assured Tenancy (Formerly AST): Landlord Repair Obligations | FixWell',
+    title: 'Assured Tenancy: Landlord Repair Obligations | FixWell',
     h1: 'Assured Tenancy Landlord Maintenance Obligations (Formerly Assured Shorthold Tenancy)',
     metaDescription:
-      'Landlord repair obligations under an assured tenancy in England (formerly assured shorthold): Section 11 Landlord and Tenant Act 1985, Homes Act 2018, gas safety, EICR, EPC, and what changed on 1 May 2026.',
+      'Landlord repair duties under an assured tenancy in England: Section 11, the 2018 Homes Act, gas safety, EICR, EPC and what changed on 1 May 2026.',
     macroContext:
       'How assured tenancies (formerly ASTs) define repair and maintenance responsibilities for landlords and tenants in England: what landlords must maintain and what tenants are responsible for',
     intent: 'Informational: landlord legal knowledge',
@@ -461,10 +461,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-02',
     slug: 'managing-rental-property-remotely-maintenance',
     pageType: 'outer-info',
-    title: 'How to Manage a Rental Property from a Distance | FixWell Services',
+    title: 'Managing a Rental Property from a Distance | FixWell',
     h1: "How to Manage a Rental Property Remotely: A Landlord's Guide",
     metaDescription:
-      'How to manage maintenance for a rental property in Salisbury or Wiltshire when you live elsewhere: legal obligations for overseas landlords, inspection frequency, emergency protocols, contractor networks, and property management apps.',
+      'Managing a Salisbury or Wiltshire rental from a distance: legal duties, how often to inspect, emergency plans, contractors and useful apps.',
     macroContext:
       'Managing property maintenance for remote landlords: trusted local contractors, inspection schedules, emergency procedures, and using property maintenance services in Salisbury',
     intent: 'Informational: absentee landlord audience',
@@ -494,10 +494,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-03',
     slug: 'garden-maintenance-seasons-wiltshire',
     pageType: 'outer-info',
-    title: 'Garden Maintenance Through the Seasons in Wiltshire | FixWell',
+    title: 'Seasonal Garden Maintenance Guide for Wiltshire | FixWell',
     h1: 'Garden Maintenance Through the Seasons in Wiltshire',
     metaDescription:
-      'Seasonal garden maintenance guide for Wiltshire: chalk downland and clay vale soil conditions, frost dates, spring through winter task lists, and common Wiltshire garden issues explained.',
+      'Seasonal garden maintenance for Wiltshire: chalk and clay soils, frost dates and what to do in spring, summer, autumn and winter.',
     macroContext:
       'Seasonal garden maintenance calendar for Wiltshire: spring planting, summer lawn care, autumn leaf clearance, winter garden protection, and fencing/paving upkeep',
     intent: 'Informational: seasonal gardening guide for Wiltshire climate',
@@ -535,10 +535,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-04',
     slug: 'how-to-paint-skirting-boards',
     pageType: 'outer-info',
-    title: 'How to Paint Skirting Boards Without Ruining Your Carpet | FixWell',
+    title: 'How to Paint Skirting Boards Without Mess | FixWell',
     h1: 'How to Paint Skirting Boards Without Ruining Your Carpet',
     metaDescription:
-      'Complete guide to painting skirting boards: oil-based gloss vs water-based satin, preparation steps, protecting carpets, coats required, drying times, and common mistakes to avoid.',
+      'How to paint skirting boards: gloss or satin, preparation, protecting carpets, number of coats, drying times and common mistakes to avoid.',
     macroContext:
       'Step-by-step guide to painting skirting boards professionally: preparation, primer, gloss technique, masking, and protecting carpets and floors',
     intent: 'Informational: consolidates 3 duplicate blog posts on this topic',
@@ -584,10 +584,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-05',
     slug: 'home-renovation-planning-guide-salisbury',
     pageType: 'outer-info',
-    title: 'Home Renovation Planning Guide for Salisbury Homeowners | FixWell',
+    title: 'Home Renovation Planning Guide: Salisbury | FixWell',
     h1: 'Home Renovation Planning Guide for Salisbury Homeowners',
     metaDescription:
-      'Planning a home renovation in Salisbury: permitted development rights, Conservation Area rules, listed building consent, Building Regulations approval, budgeting, trade sequencing, and contractor vetting in Wiltshire.',
+      'Planning a renovation in Salisbury? Permitted development, Conservation Areas, listed buildings, Building Regulations, budgeting and choosing trades.',
     macroContext:
       'Planning a home renovation in Salisbury: budgeting, sequencing trades, planning permission requirements, managing contractors, and choosing between full renovation and targeted improvements',
     intent: 'Informational: pre-renovation research query',
@@ -625,10 +625,10 @@ export const outerSubPages: OuterPage[] = [
     id: 'outer-sub-06',
     slug: 'common-home-repair-problems-older-uk-properties',
     pageType: 'outer-info',
-    title: 'Common Home Repair Problems in Older UK Properties | FixWell Services',
+    title: 'Common Repair Problems in Older UK Homes | FixWell',
     h1: 'Common Home Repair Problems in Older UK Properties',
     metaDescription:
-      'Most common repair problems in older UK properties: rising damp, penetrating damp, condensation, failed pointing, timber decay, sash window faults, and single-glazing heat loss, with Salisbury period property context.',
+      'Common repair problems in older UK homes: damp, condensation, failed pointing, timber decay, sash window faults and heat loss, with Salisbury examples.',
     macroContext:
       'Most common maintenance and repair issues in older UK homes: damp, cracked plaster, rotting timber, outdated wiring, sash window failures, and how to address each',
     intent: 'Informational: Salisbury has significant older property stock',
@@ -675,7 +675,7 @@ outerSubPages.push({
   title: 'Damp in Older Salisbury Homes: Causes & Diagnosis | FixWell',
   h1: 'Damp in Older Salisbury Homes: Causes, Diagnosis & Who to Call',
   metaDescription:
-    'Rising damp, penetrating damp, and condensation in older Salisbury properties: how to tell them apart, causes, and when to call a specialist. FixWell Services.',
+    'Rising damp, penetrating damp and condensation in older Salisbury homes: how to tell them apart, what causes each and when to call a specialist.',
   macroContext:
     'Differentiating rising damp, penetrating damp, and condensation in older Salisbury and Wiltshire properties: causes, visible signs, diagnosis, and the boundary between handyman-scope repair and specialist damp-proofing work',
   intent: 'Informational: high-intent diagnostic query with a referral-commercial edge',
