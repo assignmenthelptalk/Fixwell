@@ -297,7 +297,7 @@ export const outerHubPages: OuterPage[] = [
     title: 'When Do You Need an Emergency Handyman? | FixWell',
     h1: 'When Do You Need an Emergency Handyman? Key Warning Signs',
     metaDescription:
-      'When to call an emergency handyman: burst pipes, broken locks, storm damage and heating failure, and how to get same-day help in Salisbury.',
+      'When to call an emergency handyman: burst pipes, broken locks, storm damage and heating failure, and how to get help in Salisbury.',
     macroContext:
       'Signs that a repair cannot wait: burst pipes, electrical faults, broken locks, storm damage, heating failure, and how to find emergency help in Salisbury',
     intent: 'Informational: urgency trigger education',

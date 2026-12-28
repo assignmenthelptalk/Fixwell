@@ -105,12 +105,12 @@ export const coreHubPages: CorePage[] = [
     id: 'core-hub-02',
     slug: 'emergency-handyman-salisbury',
     pageType: 'service-hub',
-    title: 'Emergency Handyman Salisbury | Same-Day Repairs | FixWell',
-    h1: 'Emergency Handyman Salisbury: Same-Day Callouts',
+    title: 'Emergency Handyman Salisbury | Evenings & Weekends',
+    h1: 'Emergency Handyman Salisbury: Evenings & Weekends',
     metaDescription:
-      'Emergency handyman in Salisbury: same-day callouts for burst pipes, broken locks and storm damage. Mon–Sun, 7am–8pm. Call +44 7391 599 078.',
+      'Emergency handyman in Salisbury for burst pipes, broken locks and storm damage. Mon–Fri 5pm–8pm, Sat–Sun 9am–5pm. Call +44 7391 599 078.',
     macroContext:
-      'Same-day emergency handyman callouts in Salisbury for burst pipes, broken locks, electrical faults, heating failures, storm damage',
+      'Evening and weekend emergency handyman callouts in Salisbury for burst pipes, broken locks, electrical faults, heating failures, storm damage',
     priority: 'P0',
     linksTo: [
       'handyman-services-salisbury',
@@ -423,7 +423,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Plumbing Leak Repairs Salisbury | FixWell Services',
     h1: 'Plumbing Leak Repairs in Salisbury',
     metaDescription:
-      'Plumbing leak repairs in Salisbury: burst pipes, dripping joints, radiator valves and under-sink leaks. Same-day emergency response. Fully insured.',
+      'Plumbing leak repairs in Salisbury: burst pipes, dripping joints, radiator valves and under-sink leaks. Evening and weekend visits. Fully insured.',
     macroContext:
       'Emergency and routine plumbing leak repairs in Salisbury: burst pipes, dripping taps, leaking joints, and water damage prevention',
     priority: 'P1',
@@ -467,7 +467,7 @@ export const tier2ServicePages: CorePage[] = [
     title: 'Broken Lock & Door Repair Salisbury | FixWell Services',
     h1: 'Broken Lock & Door Repair in Salisbury',
     metaDescription:
-      'Broken lock and door repairs in Salisbury: cylinders, strike plates, multipoint locks and door realignment, with same-day response. Fully insured.',
+      'Broken lock and door repairs in Salisbury: cylinders, strike plates, multipoint locks and door realignment. Evening and weekend visits. Fully insured.',
     macroContext:
       'Broken lock and door repairs in Salisbury: lock replacement, door alignment, hinge repair, security restoration for homes and rental properties',
     priority: 'P1',
@@ -840,7 +840,7 @@ export const locationPages: CorePage[] = [
     title: 'Handyman Amesbury | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Amesbury: Local, Reliable & Fully Insured',
     metaDescription:
-      'Professional handyman in Amesbury, SP4: home repairs, property maintenance, landlord services and same-day emergency callouts. Call +44 7391 599 078.',
+      'Professional handyman in Amesbury, SP4: home repairs, property maintenance, landlord services, evenings and weekends. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Amesbury, Wiltshire: home repairs, maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
@@ -869,7 +869,7 @@ export const locationPages: CorePage[] = [
     title: 'Handyman Wilton | Repairs & Maintenance | FixWell',
     h1: 'Handyman in Wilton: Professional Home Repair Service',
     metaDescription:
-      'Professional handyman in Wilton, SP2: period property repairs, home maintenance, carpentry and same-day emergency callouts. Call +44 7391 599 078.',
+      'Professional handyman in Wilton, SP2: period property repairs, home maintenance, carpentry, evenings and weekends. Call +44 7391 599 078.',
     macroContext: 'Handyman services in Wilton, Wiltshire: home repairs, property maintenance and emergency callouts',
     priority: 'P2',
     linksTo: [
