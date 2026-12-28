@@ -9,12 +9,12 @@ const candidates = [
   { icon: '🛡️', label: 'Fully Insured', detail: 'Public liability up to £2 million' },
   credentials?.qualifications
     ? { icon: '🎓', label: 'Qualified', detail: credentials.qualifications }
-    : { icon: '⚡', label: 'Same-Day Available', detail: 'Emergency callouts covered' },
+    : { icon: '⚡', label: 'Evenings & Weekends', detail: 'No time off work needed' },
   { icon: '📍', label: 'Local Business', detail: 'Based in Salisbury, SP2' },
   { icon: '💬', label: 'Free Quotes', detail: 'No obligation estimates' },
   reviews && reviews.reviewCount > 0
     ? { icon: '⭐', label: `${reviews.overallRating} on Google`, detail: `Based on ${reviews.reviewCount} Google reviews` }
-    : { icon: '⚡', label: 'Same-Day Available', detail: 'Emergency callouts covered' },
+    : { icon: '⚡', label: 'Evenings & Weekends', detail: 'No time off work needed' },
 ];
 const signals = [...new Map(candidates.map((s) => [s.label, s])).values()];
 ---
